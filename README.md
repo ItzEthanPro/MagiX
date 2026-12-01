@@ -1,2 +1,2 @@
 # MagiX
-A heavy, suffocating blackness crept across the edges of his vision, dragging him down into a sleep deeper than anything he had ever known.
+A heavy, suffocating darkness crept across the edges of his vision, pulling him into a sleep deeper than any he had ever known.
